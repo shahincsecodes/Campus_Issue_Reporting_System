@@ -1,0 +1,459 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, lavenderblush, ghostwhite);
+    color: midnightblue;
+}
+
+.container {
+    width: 90%;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.header {
+    background: white;
+    border-bottom: 1px solid lightsteelblue;
+    box-shadow: 0 2px 10px gainsboro;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 72px;
+}
+
+.logo {
+    color: midnightblue;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: seagreen;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#roleLabel {
+    color: slategray;
+    font-size: 14px;
+}
+
+.welcome {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    margin: 28px 0;
+    padding: 26px 36px;
+    background: white;
+    border: 1px solid lightsteelblue;
+    border-top: 4px solid seagreen;
+    border-radius: 18px;
+    box-shadow: 0 10px 28px gainsboro;
+}
+
+.welcome-art {
+    width: 40%;
+    max-width: 360px;
+    flex-shrink: 0;
+}
+
+.welcome-art img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.welcome-text {
+    flex: 1;
+}
+
+.welcome h1 {
+    margin: 10px 0 0;
+    font-size: 31px;
+    line-height: 1.3;
+    color: midnightblue;
+    max-width: 560px;
+}
+
+.welcome .eyebrow {
+    color: steelblue;
+}
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.card {
+    padding: 24px;
+    background: white;
+    border: 1px solid lightsteelblue;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px gainsboro;
+    transition: box-shadow 0.2s;
+}
+
+.card:hover {
+    box-shadow: 0 7px 20px gainsboro;
+}
+
+h2, h3 {
+    margin-top: 0;
+}
+
+.page-heading h2 {
+    padding-left: 12px;
+    border-left: 4px solid seagreen;
+    color: midnightblue;
+}
+
+.card h3 {
+    padding-bottom: 10px;
+    border-bottom: 1px solid lightsteelblue;
+    color: midnightblue;
+}
+
+.login {
+    max-width: 460px;
+    margin: 0 auto 45px;
+}
+
+.login > p, .page-heading p, .hint {
+    color: slategray;
+}
+
+.role-buttons {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.role-button {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid lightsteelblue;
+    border-radius: 8px;
+    background: white;
+    color: midnightblue;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.role-button:not(.selected):hover {
+    background: aliceblue;
+}
+
+.role-button.selected {
+    background: steelblue;
+    color: white;
+}
+
+#adminButton.selected {
+    background: seagreen;
+    border-color: seagreen;
+}
+
+.role-button:hover {
+    border-color: steelblue;
+}
+
+.credentials {
+    padding: 15px;
+    margin-bottom: 18px;
+    background: aliceblue;
+    border-left: 4px solid steelblue;
+    border-radius: 8px;
+    color: midnightblue;
+}
+
+.credentials p {
+    margin: 8px 0 0;
+}
+
+label {
+    display: block;
+    margin: 13px 0 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid lightsteelblue;
+    border-radius: 7px;
+    font: inherit;
+    background: white;
+    transition: border-color 0.2s;
+}
+
+input::placeholder, textarea::placeholder {
+    color: gray;
+}
+
+input:hover, select:hover, textarea:hover {
+    border-color: steelblue;
+}
+
+#category {
+    border-color: seagreen;
+    background: honeydew;
+    font-weight: bold;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid steelblue;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+.primary-button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 13px;
+    border: 0;
+    border-radius: 8px;
+    background: steelblue;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 4px 12px lightsteelblue;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.primary-button:hover {
+    background: royalblue;
+    transform: translateY(-1px);
+}
+
+.outline-button {
+    padding: 10px 14px;
+    border: 1px solid steelblue;
+    border-radius: 8px;
+    background: white;
+    color: steelblue;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.outline-button:hover {
+    background: aliceblue;
+}
+
+.message {
+    color: firebrick;
+    font-size: 14px;
+}
+
+.page-heading {
+    margin-bottom: 20px;
+}
+
+.page-heading p {
+    line-height: 1.6;
+}
+
+.columns {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.form-card, .list-card {
+    flex: 1;
+    min-width: 0;
+}
+
+.list-hint {
+    margin-top: -5px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: slategray;
+}
+
+.report-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.report {
+    padding: 15px;
+    background: white;
+    border: 1px solid gainsboro;
+    border-left: 4px solid seagreen;
+    border-radius: 9px;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.report:hover {
+    border-color: darkseagreen;
+    background: white;
+}
+
+.report h4 {
+    margin: 0 0 8px;
+    color: midnightblue;
+    font-size: 16px;
+}
+
+.report p {
+    margin: 7px 0;
+    color: slategray;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.report .status {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 15px;
+    background: moccasin;
+    color: saddlebrown;
+    font-weight: bold;
+}
+
+.report .resolved {
+    background: honeydew;
+    color: forestgreen;
+}
+
+.resolve-button {
+    padding: 9px 14px;
+    margin-top: 10px;
+    border: 0;
+    border-radius: 7px;
+    background: seagreen;
+    color: white;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.resolve-button:hover {
+    background: forestgreen;
+}
+
+.delete-button {
+    padding: 9px 14px;
+    margin-top: 10px;
+    border: 1px solid indianred;
+    border-radius: 7px;
+    background: white;
+    color: firebrick;
+    font-weight: bold;
+}
+
+.delete-button:hover {
+    background: mistyrose;
+}
+
+.resolve-button + .delete-button {
+    margin-left: 8px;
+}
+
+.stats {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.stat {
+    flex: 1;
+    border-top: 4px solid steelblue;
+    background: white;
+}
+
+.stat:nth-child(2) {
+    border-top-color: darkgoldenrod;
+}
+
+.stat:nth-child(3) {
+    border-top-color: forestgreen;
+}
+
+.stat span {
+    color: slategray;
+}
+
+.stat strong {
+    display: block;
+    margin-top: 10px;
+    font-size: 30px;
+    color: midnightblue;
+}
+
+.admin-card {
+    margin-bottom: 40px;
+}
+
+footer {
+    padding: 24px;
+    color: slategray;
+    text-align: center;
+    border-top: 1px solid lightsteelblue;
+    background: white;
+    margin-top: 25px;
+}
+
+@media (max-width: 700px) {
+    .welcome {
+        flex-direction: column;
+        gap: 0;
+        padding: 24px;
+        text-align: center;
+    }
+
+    .welcome-art {
+        width: 85%;
+        max-width: 280px;
+    }
+
+    .welcome h1 {
+        font-size: 25px;
+    }
+
+    .columns, .stats {
+        flex-direction: column;
+    }
+
+    .form-card, .list-card, .stat {
+        width: 100%;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .welcome {
+        margin-top: 18px;
+    }
+
+    .role-buttons {
+        gap: 8px;
+    }
+}
+
+button:focus-visible, a:focus-visible {
+    outline: 3px solid steelblue;
+    outline-offset: 3px;
+}

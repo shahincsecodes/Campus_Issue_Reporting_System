@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusCare | Campus Issue Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a class="logo" href="#home">Campus<span>Care</span></a>
+            <div class="header-right">
+                <span id="roleLabel"></span>
+                <button id="logoutButton" class="outline-button" hidden>Log out</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" id="home">
+        <section class="welcome">
+            <div class="welcome-art">
+                <img
+                    src="campuscare.png"
+                    alt="CampusCare logo with a shield and leaves">
+            </div>
+            <div class="welcome-text">
+                <p class="eyebrow">CAMPUS ISSUE REPORTING PORTAL</p>
+                <h1>Make our campus better, one report at a time.</h1>
+            </div>
+        </section>
+
+        <section class="login card" id="loginSection">
+            <h2>Login to CampusCare</h2>
+            <p>Choose your role and enter the details below.</p>
+            <div class="role-buttons">
+                <button id="studentButton" class="role-button selected" type="button">Student</button>
+                <button id="adminButton" class="role-button" type="button">Admin</button>
+            </div>
+            <div class="credentials">
+                <strong id="loginRole">Student login details</strong>
+                <p>Username: <b id="demoUsername">student</b></p>
+                <p>Password: <b id="demoPassword">student123</b></p>
+            </div>
+            <form id="loginForm">
+                <label for="username">Username</label>
+                <input id="username" type="text" required autocomplete="username">
+                <label for="password">Password</label>
+                <input id="password" type="password" required autocomplete="current-password">
+                <button class="primary-button" type="submit">Login</button>
+                <p id="loginMessage" class="message" role="status"></p>
+            </form>
+        </section>
+
+        <section id="studentSection" hidden>
+            <div class="page-heading">
+                <h2>Student Portal</h2>
+                <p>Submit an issue and check the status of reported issues.</p>
+            </div>
+            <div class="columns">
+                <section class="card form-card">
+                    <h3>Report an Issue</h3>
+                    <form id="reportForm">
+                        <label for="issueTitle">Issue Title</label>
+                        <input id="issueTitle" type="text" maxlength="60" required
+                            placeholder="e.g. Broken classroom fan">
+                        <label for="category">Category</label>
+                        <select id="category" required>
+                            <option value="">Select category</option>
+                            <option>Electricity</option>
+                            <option>Water</option>
+                            <option>Cleanliness</option>
+                            <option>Internet</option>
+                            <option>Mess Food</option>
+                            <option>Other</option>
+                        </select>
+                        <label for="location">Location</label>
+                        <input id="location" type="text" maxlength="60" required
+                            placeholder="e.g. Block A, Room 204">
+                        <label for="description">Description</label>
+                        <textarea id="description" rows="3" minlength="8"
+                            maxlength="120" required
+                            placeholder="At least 8 characters"></textarea>
+                        <p class="hint">Minimum 8 characters.</p>
+                        <button class="primary-button" type="submit">Submit Report</button>
+                        <p id="reportMessage" class="message" role="status"></p>
+                    </form>
+                </section>
+                <section class="card list-card">
+                    <h3>Reported Issues</h3>
+                    <p class="list-hint">Saved in this browser, even after refreshing.</p>
+                    <div id="studentReports" class="report-list"></div>
+                </section>
+            </div>
+        </section>
+
+        <section id="adminSection" hidden>
+            <div class="page-heading">
+                <h2>Admin Portal</h2>
+                <p>View complaints and mark issues as resolved.</p>
+            </div>
+            <div class="stats">
+                <div class="stat card"><span>Total Reports</span><strong id="totalCount">0</strong></div>
+                <div class="stat card"><span>Open</span><strong id="openCount">0</strong></div>
+                <div class="stat card"><span>Resolved</span><strong id="resolvedCount">0</strong></div>
+            </div>
+            <section class="card admin-card">
+                <h3>Manage Reports</h3>
+                <div id="adminReports" class="report-list"></div>
+            </section>
+        </section>
+    </main>
+
+    <footer>CampusCare · Web Development Mini-Project</footer>
+    <script src="script.js"></script>
+</body>
+</html>
